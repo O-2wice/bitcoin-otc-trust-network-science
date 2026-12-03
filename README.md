@@ -2,7 +2,7 @@
 
 How did positive ratings become concentrated among Bitcoin OTC users, and how sensitive is the apparent advantage of already highly rated users to the comparison benchmark?
 
-The full write-up is the [report (PDF)](report/bitcoin_otc_report.pdf). Its LaTeX source is in [overleaf/](overleaf/README.md). The [project website](https://o-2wice.github.io/bitcoin-otc-trust-network-science/) explains the project and the network science concepts for a general reader; its source is in [docs/](docs/).
+The full write-up is the [report (PDF)](report/bitcoin_otc_report.pdf). The [project website](https://o-2wice.github.io/bitcoin-otc-trust-network-science/) explains the project and the network science concepts for a general reader; its source is in [docs/](docs/).
 
 ## Data
 
@@ -52,7 +52,6 @@ View the [positive-network overview](outputs/structure/full_positive_network_lay
 
 ```text
 data/              Download instructions; the SNAP source file is not stored in Git
-overleaf/          LaTeX report source, bibliography, template, and figures
 report/            Compiled report (bitcoin_otc_report.pdf)
 scripts/           Analysis scripts, the eight-script runner, and the checker
 notebooks/         Data audit, structure and models, temporal analysis, follow-up checks, theory comparison, degree correlations

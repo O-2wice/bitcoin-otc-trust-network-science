@@ -20,3 +20,6 @@ outputs/cytoscape/*_raw.png
 outputs/structure/.fuse_hidden*
 ai/
 turnitin/
+
+# Overleaf package is kept locally, not in the repository
+overleaf/
