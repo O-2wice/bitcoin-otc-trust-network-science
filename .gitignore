@@ -5,8 +5,6 @@ report/*
 *.[pP][dD][fF]
 !report/bitcoin_otc_report.pdf
 presentation/
-PLAN.md
-AI_DISCLOSURE.md
 data/*.gz
 outputs/cytoscape/*.graphml
 outputs/cytoscape/*.cys
@@ -14,12 +12,4 @@ outputs/cytoscape/animation_frames/
 outputs/cytoscape/captures/
 outputs/cytoscape/cyanimator_verified/
 outputs/cytoscape/*_raw.png
-.deck_build/
-.codex-finalizer/
-.chart-data-*/
 outputs/structure/.fuse_hidden*
-ai/
-turnitin/
-
-# Overleaf package is kept locally, not in the repository
-overleaf/
